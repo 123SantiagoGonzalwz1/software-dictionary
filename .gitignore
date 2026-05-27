@@ -1,0 +1,46 @@
+# Entorno virtual
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Base de datos SQLite
+*.db
+*.sqlite3
+
+# Variables de entorno
+.env
+
+# VS Code
+.vscode/
+
+# JetBrains
+.idea/
+
+# Logs
+*.log
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Pytest
+.pytest_cache/
+
+# Coverage
+.coverage
+htmlcov/
+
+# Archivos temporales
+tmp/
+temp/
+
+# Archivos de build
+dist/
+build/
+
+# FastAPI cache
+*.cache

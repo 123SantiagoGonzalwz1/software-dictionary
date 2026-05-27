@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+
+{% block content %}
+    <h1 class="text-3xl font-bold mb-4">
+        Software Dictionary
+    </h1>
+    
+    <a 
+        href="/notes/create" 
+        class="bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded">
+        New Note
+    </a>
+
+    <div class="mt-6">
+        {% for note in notes %}
+            <div class="bg-white p-4 rounded shadow mb-4">
+                <h2 class="text-xl font-semibold">{{ note.title }}</h2>
+                <p class="text-gray-700 mt-2">{{ note.category }}</p>
+                <a href="/notes/{{ note.id }}" class="text-blue-500 hover:underline mt-2 inline-block">
+                    View Details
+                </a>
+            </div>
+        {% else %}
+            <p class="text-gray-500">No notes available. Create one!</p>
+        {% endfor %}
+{% endblock %}
