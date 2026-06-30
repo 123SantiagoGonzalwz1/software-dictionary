@@ -8,6 +8,8 @@ class Note(Base):
 
     title = Column(String(255), nullable=False)
 
-    category = Column(String(255), nullable=False)
+    category = Column(String, nullable=False)
+    
+    tags = Column(String)
 
     content = Column(Text, nullable=False)

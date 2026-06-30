@@ -1,0 +1,19 @@
+html, body {
+    height: 100%;
+}
+
+body {
+    overflow: hidden;
+}
+
+#sidebar {
+    transition: width .3s ease;
+}
+
+.menu-item {
+    transition: background-color .2s ease;
+}
+
+.menu-item:hover {
+    background: #374151;
+}

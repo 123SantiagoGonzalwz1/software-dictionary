@@ -7,22 +7,27 @@
     class="bg-white p-6 rounded"
 >
         <div class="mb-4">
-            <label for="title" class="block text-gray-700 font-bold mb-2">Title</label>
+            <label for="title" class="block text-gray-700 font-bold mb-2">Titulo</label>
             <input type="text" id="title" name="title" class="shadow appearance-none border rounded w-full py-2 px-3 text-gray-700 leading-tight focus:outline-none focus:shadow-outline">
         </div>
 
         <div class="mb-4">
-            <label for="category" class="block text-gray-700 font-bold mb-2">Category</label>
+            <label for="category" class="block text-gray-700 font-bold mb-2">Categoria</label>
             <input type="text" id="category" name="category" class="shadow appearance-none border rounded w-full py-2 px-3 text-gray-700 leading-tight focus:outline-none focus:shadow-outline">
         </div>
 
         <div class="mb-4">
-            <label for="content" class="block text-gray-700 font-bold mb-2">Content</label>
+            <label for="tags" class="block text-gray-700 font-bold mb-2">Etiqueta</label>
+            <input type="text" id="tags" name="tags" placeholder="python, fastapi, sql" class="shadow appearance-none border rounded w-full py-2 px-3 text-gray-700 leading-tight focus:outline-none focus:shadow-outline">
+        </div>
+
+        <div class="mb-4">
+            <label for="content" class="block text-gray-700 font-bold mb-2">Contenido</label>
             <textarea id="content" name="content" rows="15" class="shadow appearance-none border rounded w-full py-2 px-3 text-gray-700 leading-tight focus:outline-none focus:shadow-outline"></textarea>
         </div>
 
         <button type="submit" class="bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded">
-            Save Note
+            Guardar Nota
         </button>
     </form>
 {% endblock %}

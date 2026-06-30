@@ -1,14 +1,24 @@
 {% extends "base.html" %}
 
 {% block content %}
-    <h1 class="text-3xl font-bold mb-4">
-        Software Dictionary
-    </h1>
-    
+    <form class="my-5">
+        <input
+            type="text"
+            name="search"
+            value="{{ search }}"
+            placeholder="Buscar..."
+            class="border p-2 w-full"
+        >
+
+    </form>
+    <p class="mb-4">
+        Esta es una pequeña app para agregar notas sobre deficiones de temas de software
+        de cualquier tipo.
+    </p>
     <a 
         href="/notes/create" 
         class="bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded">
-        New Note
+        Nueva Nota
     </a>
 
     <div class="mt-6">
@@ -17,10 +27,10 @@
                 <h2 class="text-xl font-semibold">{{ note.title }}</h2>
                 <p class="text-gray-700 mt-2">{{ note.category }}</p>
                 <a href="/notes/{{ note.id }}" class="text-blue-500 hover:underline mt-2 inline-block">
-                    View Details
+                    Ver Detalle
                 </a>
             </div>
         {% else %}
-            <p class="text-gray-500">No notes available. Create one!</p>
+            <p class="text-gray-500">Ninguna nota ha sido creada. ¡Create una!</p>
         {% endfor %}
 {% endblock %}
